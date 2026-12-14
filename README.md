@@ -29,16 +29,37 @@ modeled. Only CONUS48+DC interstate routes are included; same-state/self cells
 are outside-scope placeholders. Five-year ACS estimates are not cumulative
 five-year mover counts. No fine-scale uncertainty intervals are provided.
 
-## Plotly alternative
+## Optional offline interactive maps
 
-Open `visualization_plotly.ipynb` and Run All for polygon hover values, zoom/pan,
-and directed Top-K corridors. It shares the same local inputs and parameters.
-Plotly 6.3.0 is included in the dependency list. MapLibre uses a white background:
-there are no online tiles, API keys or remote geographic assets. A WebGL-capable
-browser is needed. Display geometry is simplified to 500 m by default, without
-changing the shipped boundaries or matrix values.
+The Plotly notebook has been removed. The static, already-rendered
+`visualization.ipynb` is the only notebook and can regenerate maps from the
+included data.
 
-Each Plotly cell also saves a **standalone, offline HTML** under `figures/`, with
-Plotly itself embedded. Open these HTML files directly if the notebook viewer
-does not execute interactive HTML. The Matplotlib notebook remains available
-for static viewing and paper-style figures.
+Pre-generated interactive HTML maps are retained in `figures/`:
+
+- `plotly_PUMA_marginals_2021.html`: national PUMA inflow and outflow.
+- `plotly_top200_corridors_2021_all_all.html`: Top-200 interstate corridors.
+- `plotly_top1000_corridors_2021_all_all.html`: Top-1,000 interstate corridors.
+
+Download an HTML file and open it in a WebGL-capable browser for hover values,
+zoom and pan. Plotly and the map geometries are embedded; no Python installation,
+Plotly package, online tiles, API keys or internet connection is required to view
+these HTML files. They are fixed examples, not a replacement for changing
+parameters in the static notebook. GitHub file previews do not execute them.
+
+## Downloading the complete dataset
+
+The full-resolution GeoPackage boundaries are stored with **Git LFS**. With Git
+and Git LFS installed, obtain the complete project using:
+
+```bash
+git lfs install
+git clone https://github.com/SalviaL/PUMAs_OD_Migrants.git
+cd PUMAs_OD_Migrants
+git lfs pull
+```
+
+If downloading a ZIP instead, check that `Boundaries/*.gpkg` contains actual
+GeoPackage files rather than small text LFS pointers. If it contains pointers,
+use the clone procedure above before running the notebook. The notebook uses
+only relative paths; keep the directory structure intact.

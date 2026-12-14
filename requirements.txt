@@ -5,5 +5,4 @@ pyogrio
 matplotlib
 jupyterlab
 ipykernel
-plotly==6.3.0
 pyproj
