@@ -1,0 +1,293 @@
+{
+  "status": "complete",
+  "version": "MIGPUMA-origin_PUMA-destination_Finucan-20261213",
+  "name": "MuSCL downscaled PUMA OD constrained by observed origin MIGPUMA x destination PUMA counts",
+  "source_checkpoint_sha256": "3471230db40395ba224c3e3586c0c575a926cc1a334bbecc84e5564b30dd55f5",
+  "model": "MuSCL AS+0.1SC, six windows, epoch668",
+  "scope": "CONUS48+DC directed interstate migration only; no intrastate or self-flow",
+  "calibration": "Each origin MIGPUMA x destination PUMA is a separate multinomial joint-mode block",
+  "matrix_key": "flow",
+  "axis_order": [
+    "origin PUMA",
+    "destination PUMA"
+  ],
+  "mixed_constraints_preserved": true,
+  "MIGPUMA_OD_constraints_preserved": true,
+  "STATE_OD_constraints_preserved": true,
+  "PUMA_inflow_exact_by_construction": true,
+  "origin_PUMA_allocation": "model inferred within each origin MIGPUMA",
+  "counts": "ACS five-year period estimates of preceding-year migration, not five-year cumulative movers",
+  "uncertainty": "No fine-OD sampling or model uncertainty intervals",
+  "products": [
+    {
+      "year": 2016,
+      "window": "2012-2016",
+      "file": "MuSCL_PUMA_mixed_finucan_2016.npz",
+      "sha256": "df257503480b4b56af82fe28e32ac664e9afc6b20a930b9fa5af551d92072984",
+      "bytes": 1520398,
+      "constraint_file": "constraints/ACS_MIGPUMA_to_PUMA_2016.npz",
+      "constraint_sha256": "90c3c84410947f3d3fb869a7da83b92bb1eff8403878f651819cc6afbeab4810",
+      "constraint_bytes": 471714,
+      "total_persons": 7122422,
+      "positive_routes": 758841,
+      "arrays": {
+        "flow": {
+          "shape": [
+            2336,
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_ids": {
+          "shape": [
+            2336
+          ],
+          "dtype": "<U8"
+        },
+        "puma_STATE_owners": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_to_MIGPUMA": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "MIGPUMA_ids": {
+          "shape": [
+            975
+          ],
+          "dtype": "<U8"
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "window": "2013-2017",
+      "file": "MuSCL_PUMA_mixed_finucan_2017.npz",
+      "sha256": "dc872a450e3df33b8a0c1e2761e88ecec461f49b17aae70a393aa013e854c22c",
+      "bytes": 1533648,
+      "constraint_file": "constraints/ACS_MIGPUMA_to_PUMA_2017.npz",
+      "constraint_sha256": "81ba40b20d958d8af49d19fda16babbffafb5097cf087f70dd18a98397c0de00",
+      "constraint_bytes": 474911,
+      "total_persons": 7213183,
+      "positive_routes": 766499,
+      "arrays": {
+        "flow": {
+          "shape": [
+            2336,
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_ids": {
+          "shape": [
+            2336
+          ],
+          "dtype": "<U8"
+        },
+        "puma_STATE_owners": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_to_MIGPUMA": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "MIGPUMA_ids": {
+          "shape": [
+            975
+          ],
+          "dtype": "<U8"
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "window": "2014-2018",
+      "file": "MuSCL_PUMA_mixed_finucan_2018.npz",
+      "sha256": "8f73ec112a354cb4715bf9c855b9e9db06b6d986ecce2d94adab1ba8d723e9e2",
+      "bytes": 1540887,
+      "constraint_file": "constraints/ACS_MIGPUMA_to_PUMA_2018.npz",
+      "constraint_sha256": "a0168f361f0999c7bfe5dc1e3da1827e2d5d18c0b7b8b94a3767516b2f1b4a26",
+      "constraint_bytes": 476846,
+      "total_persons": 7294763,
+      "positive_routes": 773052,
+      "arrays": {
+        "flow": {
+          "shape": [
+            2336,
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_ids": {
+          "shape": [
+            2336
+          ],
+          "dtype": "<U8"
+        },
+        "puma_STATE_owners": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_to_MIGPUMA": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "MIGPUMA_ids": {
+          "shape": [
+            975
+          ],
+          "dtype": "<U8"
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "window": "2015-2019",
+      "file": "MuSCL_PUMA_mixed_finucan_2019.npz",
+      "sha256": "4425acdbef2528315d52c1d032839a3a7dfc8d4677060ff75d9985fccbd0e7fd",
+      "bytes": 1544925,
+      "constraint_file": "constraints/ACS_MIGPUMA_to_PUMA_2019.npz",
+      "constraint_sha256": "28c84ee31a9fa7e15f05eae66beb9e30644a11e952f6737f20d781c664b48855",
+      "constraint_bytes": 478715,
+      "total_persons": 7314485,
+      "positive_routes": 774681,
+      "arrays": {
+        "flow": {
+          "shape": [
+            2336,
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_ids": {
+          "shape": [
+            2336
+          ],
+          "dtype": "<U8"
+        },
+        "puma_STATE_owners": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_to_MIGPUMA": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "MIGPUMA_ids": {
+          "shape": [
+            975
+          ],
+          "dtype": "<U8"
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "window": "2016-2020",
+      "file": "MuSCL_PUMA_mixed_finucan_2020.npz",
+      "sha256": "d931d432bb027d7752f9e7592bb52daa45f4e221fa951eaf607c8ee893ba6851",
+      "bytes": 1518641,
+      "constraint_file": "constraints/ACS_MIGPUMA_to_PUMA_2020.npz",
+      "constraint_sha256": "878ee666cfa28d51ef4322d826dcb7c4bb303102eb330392ca7f461ca52651a0",
+      "constraint_bytes": 470042,
+      "total_persons": 7244177,
+      "positive_routes": 749760,
+      "arrays": {
+        "flow": {
+          "shape": [
+            2336,
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_ids": {
+          "shape": [
+            2336
+          ],
+          "dtype": "<U8"
+        },
+        "puma_STATE_owners": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_to_MIGPUMA": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "MIGPUMA_ids": {
+          "shape": [
+            975
+          ],
+          "dtype": "<U8"
+        }
+      }
+    },
+    {
+      "year": 2021,
+      "window": "2017-2021",
+      "file": "MuSCL_PUMA_mixed_finucan_2021.npz",
+      "sha256": "b8bd4458b8c0b42b9886490387b1e26fa0dd2bfb18ab2b4bd6f2617b2ae5ca46",
+      "bytes": 1524423,
+      "constraint_file": "constraints/ACS_MIGPUMA_to_PUMA_2021.npz",
+      "constraint_sha256": "6485b2594e32ac0ed1274f5106979053713e3e2c91765481be147c890df3827c",
+      "constraint_bytes": 470325,
+      "total_persons": 7316911,
+      "positive_routes": 752684,
+      "arrays": {
+        "flow": {
+          "shape": [
+            2336,
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_ids": {
+          "shape": [
+            2336
+          ],
+          "dtype": "<U8"
+        },
+        "puma_STATE_owners": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "puma_to_MIGPUMA": {
+          "shape": [
+            2336
+          ],
+          "dtype": "int64"
+        },
+        "MIGPUMA_ids": {
+          "shape": [
+            975
+          ],
+          "dtype": "<U8"
+        }
+      }
+    }
+  ]
+}
