@@ -6,3 +6,4 @@ matplotlib
 jupyterlab
 ipykernel
 pyproj
+plotly==6.3.0

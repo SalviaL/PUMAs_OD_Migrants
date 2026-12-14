@@ -1,7 +1,9 @@
 # Interstate migrants at PUMA level
 
-Open **visualization.ipynb** for an already-rendered example. Run it from this
-folder to explore a different ACS window, Top-K, or origin/destination STATE FIPS.
+Choose **visualization.ipynb** for static Matplotlib maps or
+**visualization_plotly.ipynb** for interactive Plotly maps. Both include rendered
+examples and use the same bundled data. Run either notebook from this folder to
+explore a different ACS window, Top-K, or origin/destination STATE FIPS.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -29,23 +31,36 @@ modeled. Only CONUS48+DC interstate routes are included; same-state/self cells
 are outside-scope placeholders. Five-year ACS estimates are not cumulative
 five-year mover counts. No fine-scale uncertainty intervals are provided.
 
-## Optional offline interactive maps
+## Interactive Plotly notebook and offline HTML
 
-The Plotly notebook has been removed. The static, already-rendered
-`visualization.ipynb` is the only notebook and can regenerate maps from the
-included data.
+Open `visualization_plotly.ipynb` in JupyterLab and **Run All** for PUMA hover
+values, zoom/pan, and directed Top-K corridors. It uses the same `YEAR`, `TOP_K`,
+`ORIGIN_STATE` and `DESTINATION_STATE` parameters as the Matplotlib version.
 
-Pre-generated interactive HTML maps are retained in `figures/`:
+```bash
+jupyter lab visualization_plotly.ipynb
+```
+
+Plotly 6.3.0 is included in `requirements.txt`. Maps use local geometries and a
+white background, without online basemaps, tile servers or API keys. A
+WebGL-capable browser is required. Geometry is simplified to 500 m for display
+only; the supplied full-resolution boundaries and flow values are unchanged.
+
+Run the notebook locally to enable interactive outputs; only trust notebooks
+whose contents you have reviewed. GitHub's static notebook preview does not run
+interactive JavaScript. Each map also exports a standalone HTML into `figures/`
+with Plotly and the geographic data embedded. Download and open these files in
+a browser to interact without Jupyter, Python or an internet connection.
+
+Pre-generated 2017-2021 examples are included:
 
 - `plotly_PUMA_marginals_2021.html`: national PUMA inflow and outflow.
 - `plotly_top200_corridors_2021_all_all.html`: Top-200 interstate corridors.
 - `plotly_top1000_corridors_2021_all_all.html`: Top-1,000 interstate corridors.
 
-Download an HTML file and open it in a WebGL-capable browser for hover values,
-zoom and pan. Plotly and the map geometries are embedded; no Python installation,
-Plotly package, online tiles, API keys or internet connection is required to view
-these HTML files. They are fixed examples, not a replacement for changing
-parameters in the static notebook. GitHub file previews do not execute them.
+These HTML files are fixed examples; change parameters and rerun the notebook
+to generate other views. The original Matplotlib notebook remains available for
+static viewing and paper-style figures.
 
 ## Downloading the complete dataset
 
